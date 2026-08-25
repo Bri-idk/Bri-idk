@@ -19,7 +19,7 @@
 
 ### 🚀 About Me
 
-- 🔭 **Currently working on:** [CuyoX3](https://cuyox3.com)
+- 🔭 **Currently working on:** [Personal projects](https://cuyox3.com)
 - 🌱 **Actively leveling up in:** Java, Spring Boot & Modern Frontend Architecture
 - 💬 **Ask me about:** Python, Django, React, Full Stack Systems
 - ⚡ **Fun fact:** I enjoy exploring low-level mechanics with C++
