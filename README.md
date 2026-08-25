@@ -56,9 +56,12 @@
 </p>
 
 ---
-
 ### 📊 GitHub Activity
+
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Bri-idk&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Bri-idk&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  <!-- Tarjeta de Estadísticas Generales (Mirror de alta disponibilidad) -->
+  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=Bri-idk&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
+  
+  <!-- Tarjeta de Racha y Actividad Continua -->
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Bri-idk&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </div>
