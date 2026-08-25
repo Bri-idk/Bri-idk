@@ -59,9 +59,9 @@
 ### 📊 GitHub Activity
 
 <div align="center">
-  <!-- Tarjeta de Estadísticas Generales (Mirror de alta disponibilidad) -->
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=Bri-idk&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
-  
-  <!-- Tarjeta de Racha y Actividad Continua -->
+  <!-- Tarjeta de Estadísticas (Instancia Mirror sin Rate Limit) -->
+  <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=Bri-idk&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
+
+  <!-- Tarjeta de Racha (La que ya te funcionó) -->
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Bri-idk&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </div>
