@@ -2,7 +2,7 @@
 
 # ¡Hola! Soy Brian Enrique Pineda Martínez 👋
 
-### Founder @ Debx Studio · Software Engineer Full Stack · México 🇲🇽
+### Founder @ Debx Studio · Desarrollador Full Stack Jr. · México 🇲🇽
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-brianepineda.debxstudio.com-000000?style=for-the-badge&logo=cloudflare&logoColor=white)](https://brianepineda.debxstudio.com/)
 [![Debx Studio](https://img.shields.io/badge/Studio-debxstudio.com-111827?style=for-the-badge&logo=googlechrome&logoColor=white)](https://debxstudio.com/)
@@ -15,35 +15,33 @@
 
 ### 🚀 Sobre mí
 
-Fundador de [**Debx Studio**](https://debxstudio.com) e Ingeniero de Software Full Stack. Mi enfoque está en diseñar y construir software escalable, plataformas web de alto rendimiento y arquitecturas backend robustas con **Java (Spring Boot)** y ecosistemas modernos en la nube.
+Fundador de [**Debx Studio**](https://debxstudio.com) y desarrollador full stack con foco principal en **Java, Spring Boot y React**. Me gusta construir aplicaciones web desde los cimientos, diseñar arquitecturas limpias y resolver problemas prácticos mediante automatización y software modular.
 
-Combino experiencia en desarrollo de producto desde cero (desde la concepción y arquitectura hasta la infraestructura DNS y despliegue global) con bases sólidas en programación orientada a objetos y optimización de sistemas.
-
-- 🔭 **Actualmente liderando:** [**Debx Studio**](https://debxstudio.com) — estudio de desarrollo de software y construcción de soluciones SaaS.
-- 🛠️ **En desarrollo activo:** [**Jachar**](https://github.com/Bri-idk/Jachar) — editor de texto open-source de alto rendimiento en Java.
-- 🌱 **Profundizando en:** Arquitectura de microservicios con Spring Boot, micro-frontends y edge computing con Cloudflare.
-- 💼 **Experiencia:** Desarrollo full stack, automatización de procesos industriales con Django/REST y soluciones digitales a medida.
-- 💬 **Hablemos de:** Java, Spring Boot, React, diseño de SaaS, arquitectura cloud y desarrollo de producto.
-- ⚡ **Dato curioso:** Disfruto explorar mecánicas de bajo nivel e ingeniería de compiladores con C++.
+- 🔭 **Ahora mismo construyendo:** Proyectos web y herramientas digitales bajo mi estudio [**Debx Studio**](https://debxstudio.com)
+- 🛠️ **En desarrollo activo:** [**Jachar**](https://github.com/Bri-idk/Jachar) — editor de texto open-source en Java
+- 🌱 **Profundizando en:** Java moderno, desarrollo backend con Spring Boot y despliegue/infraestructura con Cloudflare
+- 💼 **Experiencia:** Desarrollo full stack freelance, automatización de procesos con Django/REST y proyectos personales
+- 💬 **Pregúntame sobre:** Java, Python, Django, React, Linux y desarrollo web
+- ⚡ **Dato curioso:** Me gusta explorar conceptos de bajo nivel con C++
 
 ---
 
-### 🏢 Iniciativa Principal: Debx Studio
+### 🌐 Iniciativa: Debx Studio
 
-[**Debx Studio**](https://debxstudio.com) es mi estudio y marca matriz orientada al desarrollo de software a medida, automatización e infraestructura digital. 
+[**Debx Studio**](https://debxstudio.com) es mi espacio de desarrollo y marca matriz donde construyo, experimento y publico mis proyectos web y aplicaciones:
 
-- **Ecosistema SaaS:** Desarrollo de plataformas web y financieras optimizadas para el rendimiento y la experiencia de usuario.
-- **Arquitectura & Infraestructura:** Despliegues globales serverless en Cloudflare, administración de DNS y APIs RESTful desacopladas.
+- **Desarrollo Web & Proyectos:** Creación de soluciones digitales y herramientas web funcionales.
+- **Infraestructura Unificada:** Configuración de DNS, routing de subdominios y despliegues estáticos/serverless en Cloudflare.
 
 ---
 
-### 🧩 Proyecto Open Source Destacado: Jachar
+### 🧩 Proyecto destacado: Jachar
 
-[**Jachar**](https://github.com/Bri-idk/Jachar) es un editor de texto ligero y modular desarrollado en Java, enfocado en el dominio de arquitectura limpia, separación de responsabilidades y patrones orientados a objetos.
+[**Jachar**](https://github.com/Bri-idk/Jachar) es un editor de texto ligero y modular desarrollado en Java, enfocado en el aprendizaje práctico de arquitectura limpia y fundamentos de programación orientada a objetos.
 
-- Diseñado inicialmente en **Swing** y evolucionado hacia **JavaFX 22** con Maven.
-- Arquitectura desacoplada: capa de I/O (`FileManager`), gestión de ventanas (`WindowManager`, `Stylizer`) y motor de estilizado dinámico vía CSS.
-- Distribución multiplataforma con ejecutables nativos y binarios JAR.
+- Comenzó como una aplicación de escritorio con **Swing** y fue migrado a **JavaFX 22** con Maven.
+- Arquitectura desacoplada: separación de lógica de archivos (`FileManager`), manejo de interfaz (`WindowManager`, `Stylizer`) y temas dinámicos con CSS.
+- Distribución como ejecutable para Windows y empaquetado multiplataforma en JAR.
 
 <p align="center">
   <img src="https://img.shields.io/github/stars/Bri-idk/Jachar?style=for-the-badge&color=2ea44f" />
@@ -77,7 +75,7 @@ Combino experiencia en desarrollo de producto desde cero (desde la concepción y
   <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" />
 </p>
 
-**Cloud, DevOps & Herramientas**
+**Herramientas, DevOps & Cloud**
 
 <p>
   <img src="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" />
@@ -86,7 +84,6 @@ Combino experiencia en desarrollo de producto desde cero (desde la concepción y
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
   <img src="https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white" />
   <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white" />
 </p>
 
 ---
